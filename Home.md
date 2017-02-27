@@ -1,6 +1,7 @@
 V3ImportExport is based at Bidar, Karnataka, India a Merchant Company formed on 31st Dec 2012.
 
 This is the best way of Innovating Trade. V3ImportExport is open and available to everybody : Importer and Exporter.
+"- Ambitious plus control appealed person with few underlying that induces self with natural inclinations, competencies & abilities like Determination, Self-Confidence & Creativity, precipitating towards destiny & action/result orienting skills."
 
 Here at V3ImportExport we recognise that each Importer and Exporter has a unique character and specifications of their respective products. Having Identified a clients personal requirements we will then do the best suitable to meet their individual requirements.
 
